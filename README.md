@@ -1,6 +1,6 @@
 # Smart Hiring Assistant
 
-## Backend
+## Backend Guide
 
 A Node.js Express backend with a `POST /bfhl` endpoint.
 
@@ -13,7 +13,7 @@ npm start
 
 Backend runs on `http://localhost:3000`.
 
-## Frontend
+## Frontend Guide
 
 A simple static frontend in `frontend/index.html`.
 
